@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration | Chitkara University</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0; padding: 20px;
+    background: linear-gradient(135deg, #e3ecf7 0%, #f7e9e9 100%);
+    font-size: 14px;
+  }
+
+  .form-box {
+    max-width: 640px; margin: auto; background: #fff;
+    padding: 0; border-radius: 14px; overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  }
+
+  /* Chitkara image banner */
+  .banner {
+    position: relative;
+    height: 160px;
+    background: #003366;
+    overflow: hidden;
+  }
+  .banner img {
+    width: 100%; height: 100%; object-fit: cover;
+    opacity: 0.85; display: block;
+  }
+  .banner-text {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column;
+    justify-content: center; align-items: center;
+    color: #fff; text-align: center;
+    background: linear-gradient(180deg, rgba(0,51,102,0.55), rgba(198,40,40,0.55));
+  }
+  .banner-text h1 { margin: 0; font-size: 22px; letter-spacing: 1px; }
+  .banner-text p  { margin: 4px 0 0; font-size: 13px; }
+
+  form { padding: 20px 26px 24px; }
+
+  fieldset {
+    border: 1px solid #dde3ec; border-radius: 10px;
+    margin-bottom: 14px; padding: 12px 16px;
+    background: #fbfcff;
+  }
+  legend {
+    font-weight: bold; color: #003366;
+    padding: 0 8px; font-size: 13px;
+  }
+
+  label { display: block; margin: 6px 0 3px; font-weight: 600; font-size: 13px; color: #222; }
+
+  input[type=text], input[type=email], input[type=tel], input[type=date],
+  select, textarea {
+    width: 100%; padding: 8px 10px;
+    border: 1px solid #c8d0dc; border-radius: 6px;
+    font-size: 13px; background: #fff;
+    transition: border 0.2s, box-shadow 0.2s;
+  }
+  input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #c62828;
+    box-shadow: 0 0 0 3px rgba(198,40,40,0.15);
+  }
+
+  .inline { display: flex; gap: 16px; flex-wrap: wrap; }
+  .inline label {
+    display: flex; align-items: center; gap: 6px;
+    font-weight: normal; margin: 4px 0;
+  }
+  .inline input { width: auto; accent-color: #c62828; }
+
+  .buttons { text-align: center; margin-top: 16px; }
+  .btn {
+    padding: 10px 26px; border: none; border-radius: 8px;
+    font-size: 14px; font-weight: 600; cursor: pointer;
+    transition: transform 0.15s, background 0.2s;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .submit { background: #c62828; color: #fff; }
+  .submit:hover { background: #a71e1e; }
+  .reset { background: #003366; color: #fff; }
+  .reset:hover { background: #002247; }
+</style>
+</head>
+<body>
+
+<div class="form-box">
+
+  <!-- Chitkara University banner image -->
+  <div class="banner">
+    <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=1200"
+         alt="Chitkara University Campus">
+    <div class="banner-text">
+      <h1>CHITKARA UNIVERSITY</h1>
+      <p>Student Registration Form</p>
+    </div>
+  </div>
+
+  <form action="#" method="post">
+
+    <fieldset>
+      <legend>Personal Details</legend>
+
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter full name">
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="student@example.com">
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number">
+
+      <label for="dob">Date of Birth</label>
+      <input type="date" id="dob" name="dob">
+    </fieldset>
+
+    <fieldset>
+      <legend>Academic Details</legend>
+
+      <label for="program">Program</label>
+      <select id="program" name="program">
+        <option value="">-- Select Program --</option>
+        <option>B.E. CSE</option>
+        <option>B.E. CSE (AI &amp; ML)</option>
+        <option>B.E. CSE (Data Science)</option>
+        <option>B.E. ECE</option>
+      </select>
+
+      <label for="semester">Semester</label>
+      <select id="semester" name="semester">
+        <option>1st</option><option>2nd</option><option>3rd</option><option>4th</option>
+        <option>5th</option><option>6th</option><option>7th</option><option>8th</option>
+      </select>
+    </fieldset>
+
+    <fieldset>
+      <legend>Gender</legend>
+      <div class="inline">
+        <label><input type="radio" name="gender" value="Male"> Male</label>
+        <label><input type="radio" name="gender" value="Female"> Female</label>
+        <label><input type="radio" name="gender" value="Other"> Other</label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Hobbies / Interests</legend>
+      <div class="inline">
+        <label><input type="checkbox" name="hobby" value="Coding"> Coding</label>
+        <label><input type="checkbox" name="hobby" value="Sports"> Sports</label>
+        <label><input type="checkbox" name="hobby" value="Music"> Music</label>
+        <label><input type="checkbox" name="hobby" value="Reading"> Reading</label>
+        <label><input type="checkbox" name="hobby" value="Gaming"> Gaming</label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Additional Information</legend>
+      <label for="address">Address</label>
+      <textarea id="address" name="address" rows="2" placeholder="Enter address"></textarea>
+    </fieldset>
+
+    <div class="buttons">
+      <button type="submit" class="btn submit">Submit Registration</button>
+      <button type="reset" class="btn reset">Reset Form</button>
+    </div>
+
+  </form>
+</div>
+
+</body>
+</html>

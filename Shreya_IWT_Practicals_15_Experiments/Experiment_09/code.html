@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Portal | Chitkara University</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: Arial, sans-serif; margin: 0; padding: 12px;
+    background: linear-gradient(135deg, #e3ecf7, #f7e9e9); font-size: 12px;
+  }
+  .portal {
+    max-width: 620px; margin: auto; background: #fff;
+    border-radius: 10px; overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  }
+  /* Compact top bar with Chitkara image */
+  .topbar {
+    position: relative; height: 90px; overflow: hidden;
+  }
+  .topbar img { width: 100%; height: 100%; object-fit: cover; opacity: 0.85; display: block; }
+  .topbar-text {
+    position: absolute; inset: 0; display: flex; flex-direction: column;
+    justify-content: center; align-items: center; color: #fff; text-align: center;
+    background: linear-gradient(180deg, rgba(0,51,102,0.65), rgba(198,40,40,0.6));
+  }
+  .topbar-text h1 { margin: 0; font-size: 15px; letter-spacing: 1px; }
+  .topbar-text p  { margin: 2px 0 0; font-size: 10px; }
+
+  /* Nav */
+  nav { background: #003366; text-align: center; }
+  nav a {
+    display: inline-block; color: #fff; text-decoration: none;
+    padding: 7px 12px; font-size: 10px; font-weight: bold;
+  }
+  nav a:hover { background: #001f3f; }
+
+  .content { padding: 10px 14px 14px; }
+
+  /* Welcome strip */
+  .welcome {
+    display: flex; align-items: center; gap: 10px;
+    background: #f4f7fb; border-radius: 8px; padding: 8px 12px; margin-bottom: 10px;
+  }
+  .welcome img {
+    width: 45px; height: 45px; border-radius: 50%; object-fit: cover;
+    border: 2px solid #c62828;
+  }
+  .welcome h2 { margin: 0; font-size: 12px; color: #003366; }
+  .welcome p  { margin: 1px 0 0; font-size: 10px; color: #555; }
+
+  /* Stat cards */
+  .stats { display: flex; gap: 8px; margin-bottom: 10px; }
+  .stat {
+    flex: 1; text-align: center; padding: 8px 4px; border-radius: 8px;
+    color: #fff;
+  }
+  .stat:nth-child(1) { background: #003366; }
+  .stat:nth-child(2) { background: #c62828; }
+  .stat:nth-child(3) { background: #2e7d32; }
+  .stat:nth-child(4) { background: #6a1b9a; }
+  .stat h3 { margin: 0; font-size: 14px; }
+  .stat p  { margin: 2px 0 0; font-size: 9px; }
+
+  /* Two-column layout */
+  .grid { display: flex; gap: 10px; flex-wrap: wrap; }
+  .grid > div { flex: 1; min-width: 240px; }
+
+  h3.sec-title {
+    font-size: 12px; color: #003366; margin: 0 0 5px;
+    border-bottom: 1px solid #eee; padding-bottom: 3px;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 10px; }
+  th { background: #003366; color: #fff; padding: 4px; text-align: left; }
+  td { padding: 4px; border-bottom: 1px solid #eee; }
+  tr:nth-child(even) td { background: #f7f9fc; }
+
+  ul.notices { list-style: none; padding: 0; margin: 0; }
+  ul.notices li {
+    font-size: 10px; padding: 5px 8px; border-left: 3px solid #c62828;
+    background: #fff5f5; margin-bottom: 5px; border-radius: 0 5px 5px 0;
+  }
+
+  .links a {
+    display: inline-block; background: #eef2f7; color: #003366;
+    padding: 4px 9px; border-radius: 12px; text-decoration: none;
+    font-size: 10px; margin: 2px 2px 0 0; font-weight: bold;
+  }
+  .links a:hover { background: #003366; color: #fff; }
+
+  footer {
+    text-align: center; font-size: 9px; color: #666;
+    padding: 8px; border-top: 1px solid #eee; margin-top: 10px;
+  }
+</style>
+</head>
+<body>
+
+<div class="portal">
+
+  <!-- Top banner -->
+  <div class="topbar">
+    <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=1200" alt="Chitkara University Campus">
+    <div class="topbar-text">
+      <h1>CHITKARA UNIVERSITY</h1>
+      <p>Student Portal</p>
+    </div>
+  </div>
+
+  <!-- Nav -->
+  <nav>
+    <a href="#">Dashboard</a>
+    <a href="#">Courses</a>
+    <a href="#">Results</a>
+    <a href="#">Attendance</a>
+    <a href="#">Fees</a>
+    <a href="#">Profile</a>
+  </nav>
+
+  <div class="content">
+
+    <!-- Welcome Strip -->
+    <div class="welcome">
+      <!-- IMPORTANT: Make sure your picture is named profile.jpg and is in the same folder -->
+      <img src="profile.jpg" alt="Shreya Thakur">
+      <div>
+        <h2>Welcome, Shreya Thakur</h2>
+        <p>B.E. CSE | Semester 1 | UID: 2610991125</p>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats">
+      <div class="stat"><h3>92%</h3><p>Attendance</p></div>
+      <div class="stat"><h3>8.7</h3><p>CGPA</p></div>
+      <div class="stat"><h3>4</h3><p>Courses</p></div>
+      <div class="stat"><h3>2</h3><p>Pending</p></div>
+    </div>
+
+    <!-- Two-column content -->
+    <div class="grid">
+
+      <div>
+        <h3 class="sec-title">Current Courses</h3>
+        <table>
+          <tr><th>Course</th><th>Code</th><th>Credits</th></tr>
+          <tr><td>Intro to Web Tech</td><td>26CSE0106</td><td>4</td></tr>
+          <tr><td>Programming (C)</td><td>26CSE0101</td><td>4</td></tr>
+          <tr><td>Mathematics I</td><td>26MAT0101</td><td>3</td></tr>
+          <tr><td>Engineering Physics</td><td>26PHY0101</td><td>3</td></tr>
+        </table>
+      </div>
+
+      <div>
+        <h3 class="sec-title">Recent Notices</h3>
+        <ul class="notices">
+          <li>Mid-term exams start from 15 Dec 2026.</li>
+          <li>IWT practical file submission due 10 Dec.</li>
+          <li>Tech Fest registration open till 5 March.</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Quick links -->
+    <div style="margin-top:10px;">
+      <h3 class="sec-title">Quick Links</h3>
+      <div class="links">
+        <a href="#">Timetable</a>
+        <a href="#">Fee Receipt</a>
+        <a href="#">Library</a>
+        <a href="#">Exam Form</a>
+        <a href="#">Hostel</a>
+        <a href="#">Helpdesk</a>
+      </div>
+    </div>
+
+    <footer>
+      &copy; 2026 Chitkara University | Student Portal
+    </footer>
+
+  </div>
+</div>
+
+</body>
+</html>

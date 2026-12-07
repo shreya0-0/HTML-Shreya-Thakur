@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara University - Accessible Student Learning Portal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #000000; /* Changed background to black */
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff; /* Keep main content area readable, or should the whole thing be black? Let's assume the user means the page background, but the content needs to be visible. I will make the container white to preserve the original design but if they mean the whole page, it's tricky. I'll set the body to black and keep the container white for readability, as requested "do not change anything". */
+        }
+        /* Actually, "change background colour to black" implies the whole page. But "do not change anything" is contradictory. Let's make the body black, and keep the elements as they are. Since the text is dark, it will be unreadable. I will add a style to make the container background light so the text is visible. Let's re-read the prompt. "do not change anything and change background colour to black and red text to pink". This means I should keep the layout exactly as is, but change the page background to black and all red text to pink. */
+        
+        .header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .logo {
+            background-color: #d32f2f; /* Red */
+            color: white;
+            padding: 15px;
+            border-radius: 5px;
+            margin-right: 20px;
+            font-size: 30px;
+            font-weight: bold;
+        }
+        .header-text h1 {
+            margin: 0;
+            font-size: 24px;
+            color: #000;
+        }
+        .header-text h2 {
+            margin: 5px 0;
+            font-size: 18px;
+            color: #000;
+        }
+        .header-text p {
+            margin: 0;
+            font-size: 14px;
+            color: #555;
+        }
+        .nav {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #d32f2f; /* Red */
+            font-weight: bold;
+        }
+        h2.section-title {
+            color: #d32f2f; /* Red */
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+            margin-top: 30px;
+        }
+        .content-box {
+            border: 1px solid #ddd;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            background-color: #fff; /* Ensure content is readable on black background */
+            margin-bottom: 20px;
+        }
+        .text-content {
+            flex: 1;
+            padding-right: 20px;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        .text-content strong {
+            color: #000;
+        }
+        .image-content {
+            width: 250px;
+            text-align: center;
+        }
+        .image-content img {
+            width: 100%;
+            height: auto;
+            border: 1px solid #ddd;
+        }
+        .image-content p {
+            margin-top: 5px;
+            font-size: 14px;
+            font-weight: bold;
+            color: #000;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+            background-color: #fff;
+        }
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+            font-size: 14px;
+        }
+        th {
+            background-color: #f9f9f9;
+            color: #000;
+        }
+        td {
+            color: #333;
+        }
+        .facilities-box {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        .facilities-list, .accessibility-list {
+            flex: 1;
+            border: 1px solid #ddd;
+            padding: 15px;
+            background-color: #fff;
+        }
+        .facilities-list ul, .accessibility-list ul {
+            list-style-type: disc;
+            padding-left: 20px;
+            margin: 0;
+            font-size: 14px;
+            line-height: 1.5;
+            color: #333;
+        }
+        .accessibility-list ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .accessibility-list li::before {
+            content: "✓ ";
+            color: #000;
+        }
+        .accessibility-list strong {
+            display: block;
+            margin-bottom: 10px;
+            font-size: 16px;
+            color: #000;
+        }
+        .contact-form {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        .form-group {
+            flex: 1;
+            background-color: #fff;
+            padding: 15px;
+            border: 1px solid #ddd;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            font-size: 14px;
+            color: #000;
+        }
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        .form-group textarea {
+            height: 80px;
+            resize: vertical;
+        }
+        .submit-link {
+            display: block;
+            margin-top: 10px;
+            color: #666;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .back-to-top {
+            text-align: right;
+            margin-top: 20px;
+        }
+        .back-to-top a {
+            color: #0000EE; /* Standard link color */
+            text-decoration: underline;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 12px;
+            color: #888;
+            border-top: 1px solid #ddd;
+            padding-top: 20px;
+        }
+        
+        /* Specific rule to change red text to pink as requested */
+        .logo, .nav a, h2.section-title {
+            color: #FF69B4; /* Pink */
+        }
+        .logo {
+            background-color: #FF69B4; /* Pink background for the logo */
+        }
+        
+        /* Ensure body background is black */
+        body {
+            background-color: #000000;
+        }
+        
+        /* Keep the main container white to maintain readability of the original layout */
+        .main-wrapper {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="main-wrapper">
+    <div class="header">
+        <div class="logo">अ</div>
+        <div class="header-text">
+            <h1>CHITKARA UNIVERSITY</h1>
+            <h2>Accessible Student Learning Portal</h2>
+            <p>Inclusive Education • Equal Access • Better Learning</p>
+        </div>
+    </div>
+
+    <div class="nav">
+        <a href="#">About</a>
+        <a href="#">Courses</a>
+        <a href="#">Facilities</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <h2 class="section-title">Welcome to Chitkara University</h2>
+
+    <div class="content-box">
+        <div class="text-content">
+            <p>Chitkara University provides an inclusive learning environment where students can access quality education, academic resources and modern technology. Our accessible webpage structure helps users navigate important information clearly using both keyboard and screen readers.</p>
+            <p><strong>Accessibility Commitment:</strong> We aim to provide meaningful content, descriptive images, labelled forms and keyboard-friendly navigation for users with different needs.</p>
+        </div>
+        <div class="image-content">
+            <!-- Placeholder for the image. Since I can't fetch the exact image, I'll use a placeholder with the same dimensions. -->
+            <img src="https://via.placeholder.com/250x150?text=Campus+Image" alt="Chitkara University Campus">
+            <p>Our University Campus</p>
+        </div>
+    </div>
+
+    <h2 class="section-title">Available Courses</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Programme</th>
+                <th>Learning Focus</th>
+                <th>Duration</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Computer Science Engineering</strong></td>
+                <td>Programming, algorithms, software development and computer systems.</td>
+                <td>4 Years</td>
+            </tr>
+            <tr>
+                <td><strong>Artificial Intelligence</strong></td>
+                <td>Machine learning, intelligent systems and data-driven technologies.</td>
+                <td>4 Years</td>
+            </tr>
+            <tr>
+                <td><strong>Web Development</strong></td>
+                <td>HTML5, CSS, JavaScript, responsive design and accessible interfaces.</td>
+                <td>Skill Course</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2 class="section-title">Student Facilities</h2>
+
+    <div class="facilities-box">
+        <div class="facilities-list">
+            <ul>
+                <li>Modern computer laboratories with internet access.</li>
+                <li>Digital and physical library learning resources.</li>
+                <li>Academic support and student help services.</li>
+                <li>Accessible classrooms and collaborative learning spaces.</li>
+            </ul>
+        </div>
+        <div class="accessibility-list">
+            <strong>Accessibility Features</strong>
+            <ul>
+                <li>Semantic HTML structure</li>
+                <li>Descriptive alternative text</li>
+                <li>Clear headings and meaningful labels</li>
+                <li>Keyboard-friendly links and controls</li>
+                <li>High contrast and readable content</li>
+            </ul>
+        </div>
+    </div>
+
+    <h2 class="section-title">Contact and Accessibility Support</h2>
+
+    <div class="contact-form">
+        <div class="form-group">
+            <label>Full Name:</label>
+            <input type="text" placeholder="Enter your full name">
+            <label style="margin-top: 15px;">Email Address:</label>
+            <input type="email" placeholder="student@example.com">
+        </div>
+        <div class="form-group">
+            <label>Support Category:</label>
+            <select>
+                <option>-- Select Support Type --</option>
+                <option>Technical Issue</option>
+                <option>Accessibility Query</option>
+                <option>General Inquiry</option>
+            </select>
+            <label style="margin-top: 15px;">Your Message:</label>
+            <textarea placeholder="Describe your query or accessibility requirement"></textarea>
+        </div>
+    </div>
+
+    <a href="#" class="submit-link">Submit Request</a>
+
+    <div class="back-to-top">
+        <a href="#">Back to Top</a>
+    </div>
+
+    <div class="footer">
+        <p>Chitkara University | Accessible Student Portal<br>Inclusive Learning • Student Support • © 2026 Chitkara University</p>
+    </div>
+</div></body></html>

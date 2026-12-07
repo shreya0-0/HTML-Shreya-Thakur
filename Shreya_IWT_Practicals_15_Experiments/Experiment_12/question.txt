@@ -1,0 +1,4 @@
+Experiment 12
+
+Aim:
+To create a student profile webpage and apply different CSS selectors, including element, class, ID and combined selectors, to style webpage elements.

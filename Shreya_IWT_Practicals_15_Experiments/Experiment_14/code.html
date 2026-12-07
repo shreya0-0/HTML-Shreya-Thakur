@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chitkara University Food Court</title>
+<style>
+* { box-sizing: border-box; }
+@page { size: A4 portrait; margin: 0; }
+html, body {
+    margin: 0; padding: 0; font-family: Arial, sans-serif;
+    color: #333; background: white;
+}
+.page {
+    width: 210mm; height: 297mm; padding: 8mm;
+    margin: auto; background: white;
+}
+.container {
+    height: 100%; padding: 13px; border: 2px solid #ddd;
+    display: flex; flex-direction: column;
+}
+header {
+    background: #a52a2a; color: white; text-align: center;
+    padding: 19px 10px; border-radius: 5px;
+}
+header h1 { margin: 0 0 7px; font-size: 24px; }
+header p { margin: 4px; font-size: 13px; }
+nav {
+    display: flex; justify-content: center; gap: 30px;
+    padding: 13px; border-bottom: 2px solid #ddd;
+}
+nav a {
+    color: #a52a2a; text-decoration: none;
+    font-weight: bold; font-size: 13px;
+}
+h2 {
+    color: #8b3030; font-size: 17px; margin: 13px 0 9px;
+    padding-bottom: 6px; border-bottom: 2px solid #ccc;
+}
+.intro {
+    background: #fff5f5; border-left: 5px solid #a52a2a;
+    padding: 12px; margin: 8px 0; font-size: 12px; line-height: 1.5;
+}
+.menu {
+    display: flex; flex-direction: row; flex-wrap: wrap;
+    justify-content: space-between; align-items: stretch;
+    gap: 11px; margin-top: 10px;
+}
+.food-card {
+    flex: 0 0 calc((100% - 22px) / 3); min-width: 0;
+    height: 230px; padding: 9px; border: 2px solid #ddd;
+    border-radius: 7px; background: #fafafa; text-align: center;
+    display: flex; flex-direction: column; align-items: center;
+}
+.food-card img {
+    width: 100%; height: 78px; object-fit: cover;
+    border-radius: 5px; background: #eee;
+}
+.food-card h3 { color: #a52a2a; font-size: 14px; margin: 9px 0 5px; }
+.food-card p { font-size: 11px; line-height: 1.35; margin: 4px 0; }
+.price {
+    font-weight: bold; color: #8b3030;
+    font-size: 13px; margin-top: auto;
+}
+button {
+    background: #a52a2a; color: white; padding: 7px 12px;
+    border: none; border-radius: 4px; font-size: 11px;
+    margin-top: 7px; cursor: pointer;
+}
+button:hover { background: #702020; }
+.features {
+    margin-top: 13px; padding: 10px 13px;
+    border: 1px solid #ddd; background: #fffafa;
+}
+.features h2 { margin: 0 0 7px; }
+.benefit-row { display: flex; flex-wrap: wrap; gap: 7px 12px; }
+.benefit {
+    flex: 1 1 45%; font-size: 11px; padding: 6px;
+    background: white; border-left: 3px solid #a52a2a;
+}
+.contact {
+    margin-top: 13px; padding: 12px; background: #f9eeee;
+    border: 1px solid #ddd; flex-grow: 1;
+}
+.contact h2 { margin-top: 0; }
+.contact p { font-size: 11px; margin: 8px 0; line-height: 1.4; }
+footer {
+    text-align: center; margin-top: 9px; padding: 9px;
+    border-top: 2px solid #ddd; font-size: 11px;
+}
+footer p { margin: 4px 0; }
+@media screen {
+    body { background: #eee; }
+    .page { box-shadow: 0 0 10px #bbb; }
+}
+@media screen and (max-width: 650px) {
+    .page {
+        width: 100%; height: auto; min-height: 100vh; padding: 10px;
+    }
+    .food-card { flex: 1 1 45%; }
+}
+@media screen and (max-width: 400px) {
+    .food-card { flex: 1 1 100%; }
+    nav { gap: 12px; }
+}
+@media print {
+    html, body {
+        width: 210mm; height: 297mm; padding: 0; margin: 0;
+    }
+    .page { margin: 0; box-shadow: none; break-after: avoid; }
+    .food-card { break-inside: avoid; }
+    header, .intro, .food-card, .features, .contact, button {
+        print-color-adjust: exact; -webkit-print-color-adjust: exact;
+    }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="container">
+<header>
+    <h1>CHITKARA UNIVERSITY</h1>
+    <p>Campus Food Court</p>
+    <p>Fresh Food | Great Taste | Happy Students</p>
+</header>
+<nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Food Menu</a>
+    <a href="#contact">Contact</a>
+</nav>
+<section id="home">
+    <h2>Welcome to Our Food Court</h2>
+    <p class="intro">
+        Welcome to the Chitkara University Campus
+        Food Court! Explore our delicious selection
+        of meals, snacks and beverages. Enjoy
+        affordable food choices in a comfortable
+        campus dining environment.
+    </p>
+</section>
+<section id="menu">
+    <h2>Our Delicious Food Menu</h2>
+    <div class="menu">
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58bd?w=400" alt="Burger">
+            <h3>Veg Burger</h3>
+            <p>Fresh vegetables, crispy patty and tasty sauces.</p>
+            <span class="price">Rs. 60</span>
+            <button>View Item</button>
+        </div>
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400" alt="Pizza">
+            <h3>Cheese Pizza</h3>
+            <p>Delicious pizza topped with cheese and vegetables.</p>
+            <span class="price">Rs. 120</span>
+            <button>View Item</button>
+        </div>
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=400" alt="Pasta">
+            <h3>White Sauce Pasta</h3>
+            <p>Creamy pasta with vegetables and Italian herbs.</p>
+            <span class="price">Rs. 100</span>
+            <button>View Item</button>
+        </div>
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=400" alt="Sandwich">
+            <h3>Veg Sandwich</h3>
+            <p>Grilled bread with vegetables and cheese.</p>
+            <span class="price">Rs. 50</span>
+            <button>View Item</button>
+        </div>
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1630383249896-424e482df921?w=400" alt="Indian food">
+            <h3>Masala Dosa</h3>
+            <p>Crispy dosa with potato filling, chutney and sambar.</p>
+            <span class="price">Rs. 90</span>
+            <button>View Item</button>
+        </div>
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400" alt="Cold Coffee">
+            <h3>Cold Coffee</h3>
+            <p>Refreshing chilled coffee blended with milk and ice.</p>
+            <span class="price">Rs. 70</span>
+            <button>View Item</button>
+        </div>
+    </div>
+</section>
+<section class="features">
+    <h2>Why Choose Our Food Court?</h2>
+    <div class="benefit-row">
+        <div class="benefit">Fresh and delicious food options</div>
+        <div class="benefit">Affordable meals for students</div>
+        <div class="benefit">Clean and comfortable dining area</div>
+        <div class="benefit">Variety of meals and beverages</div>
+    </div>
+</section>
+<section class="contact" id="contact">
+    <h2>Contact and Food Services</h2>
+    <p><b>University:</b> Chitkara University</p>
+    <p><b>Department:</b> Campus Food Court</p>
+    <p><b>Services:</b> Meals, Snacks and Beverages</p>
+    <p><b>Our Goal:</b> Quality food and student satisfaction.</p>
+    <p><b>Student Experience:</b> Affordable dining and convenient food choices.</p>
+
+</section>
+<footer>
+
+
+    <p>&copy; 2026 Chitkara University</p>
+    <p>Campus Food Court | HTML & CSS Practical 27-28</p>
+</footer>
+</div>
+</div>
+</body>
+</html>

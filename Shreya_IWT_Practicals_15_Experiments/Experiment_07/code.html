@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Validated Registration | Chitkara University</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0; padding: 12px;
+    background: linear-gradient(135deg, #e3ecf7, #f7e9e9);
+    font-size: 12px;
+  }
+
+  .form-box {
+    max-width: 520px; margin: auto; background: #fff;
+    border-radius: 10px; overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  }
+
+  /* Small banner */
+  .banner { position: relative; height: 95px; overflow: hidden; }
+  .banner img { width: 100%; height: 100%; object-fit: cover; opacity: 0.85; display: block; }
+  .banner-text {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column;
+    justify-content: center; align-items: center;
+    color: #fff; text-align: center;
+    background: linear-gradient(180deg, rgba(0,51,102,0.6), rgba(198,40,40,0.6));
+  }
+  .banner-text h1 { margin: 0; font-size: 16px; letter-spacing: 1px; }
+  .banner-text p  { margin: 3px 0 0; font-size: 11px; }
+
+  form { padding: 12px 16px 16px; }
+
+  fieldset {
+    border: 1px solid #dde3ec; border-radius: 8px;
+    margin-bottom: 9px; padding: 7px 11px; background: #fbfcff;
+  }
+  legend { font-weight: bold; color: #003366; padding: 0 6px; font-size: 11px; }
+
+  label { display: block; margin: 4px 0 2px; font-weight: 600; font-size: 11px; }
+  label .req { color: #c62828; }
+
+  input[type=text], input[type=email], input[type=tel], input[type=date],
+  input[type=password], input[type=number], select, textarea {
+    width: 100%; padding: 5px 7px;
+    border: 1px solid #c8d0dc; border-radius: 4px;
+    font-size: 11px; background: #fff;
+  }
+  input:focus, select:focus, textarea:focus {
+    outline: none; border-color: #c62828;
+    box-shadow: 0 0 0 2px rgba(198,40,40,0.15);
+  }
+
+  input:required:valid, select:required:valid {
+    border-color: #2e7d32;
+  }
+  input:required:invalid:not(:placeholder-shown) {
+    border-color: #c62828;
+  }
+
+  .hint { font-size: 9px; color: #777; margin: 1px 0 2px; }
+
+  .inline { display: flex; gap: 12px; flex-wrap: wrap; }
+  .inline label { display: flex; align-items: center; gap: 4px; font-weight: normal; margin: 2px 0; }
+  .inline input { width: auto; accent-color: #c62828; }
+
+  .buttons { text-align: center; margin-top: 10px; }
+  .btn {
+    padding: 7px 20px; border: none; border-radius: 6px;
+    font-size: 12px; font-weight: 600; cursor: pointer;
+    margin: 0 4px;
+  }
+  .submit { background: #c62828; color: #fff; }
+  .reset { background: #003366; color: #fff; }
+</style>
+</head>
+<body>
+
+<div class="form-box">
+
+  <div class="banner">
+    <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=1200" alt="Chitkara University">
+    <div class="banner-text">
+      <h1>CHITKARA UNIVERSITY</h1>
+      <p>Student Registration Form (HTML5 Validation)</p>
+    </div>
+  </div>
+
+  <form action="#" method="post">
+
+    <fieldset>
+      <legend>Personal Details</legend>
+
+      <label for="name">Full Name <span class="req">*</span></label>
+      <input type="text" id="name" name="name" placeholder="Enter full name"
+             required minlength="3" maxlength="40"
+             pattern="[A-Za-z ]{3,40}" title="3–40 letters only">
+      <div class="hint">Letters only, 3–40 characters.</div>
+
+      <label for="email">Email <span class="req">*</span></label>
+      <input type="email" id="email" name="email" placeholder="student@example.com" required>
+
+      <label for="phone">Phone <span class="req">*</span></label>
+      <input type="tel" id="phone" name="phone" placeholder="10-digit number"
+             required pattern="[0-9]{10}" maxlength="10" title="Exactly 10 digits">
+
+      <label for="dob">Date of Birth <span class="req">*</span></label>
+      <input type="date" id="dob" name="dob" required>
+
+      <label for="age">Age <span class="req">*</span></label>
+      <input type="number" id="age" name="age" min="16" max="60" required placeholder="16 – 60">
+    </fieldset>
+
+    <fieldset>
+      <legend>Academic Details</legend>
+
+      <label for="program">Program <span class="req">*</span></label>
+      <select id="program" name="program" required>
+        <option value="">-- Select --</option>
+        <option>B.E. CSE</option>
+        <option>B.E. CSE (AI &amp; ML)</option>
+        <option>B.E. CSE (Data Science)</option>
+        <option>B.E. ECE</option>
+      </select>
+
+      <label for="semester">Semester <span class="req">*</span></label>
+      <select id="semester" name="semester" required>
+        <option value="">-- Select --</option>
+        <option>1st</option><option>2nd</option><option>3rd</option><option>4th</option>
+        <option>5th</option><option>6th</option><option>7th</option><option>8th</option>
+      </select>
+    </fieldset>
+
+    <fieldset>
+      <legend>Security</legend>
+      <label for="password">Password <span class="req">*</span></label>
+      <input type="password" id="password" name="password"
+             placeholder="Min 8 characters" required minlength="8"
+             pattern="(?=.*[A-Za-z])(?=.*[0-9]).{8,}"
+             title="8+ characters with letters and numbers">
+      <div class="hint">8+ characters, letters + numbers.</div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Gender <span class="req">*</span></legend>
+      <div class="inline">
+        <label><input type="radio" name="gender" value="Male" required> Male</label>
+        <label><input type="radio" name="gender" value="Female"> Female</label>
+        <label><input type="radio" name="gender" value="Other"> Other</label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Hobbies</legend>
+      <div class="inline">
+        <label><input type="checkbox" name="hobby" value="Coding"> Coding</label>
+        <label><input type="checkbox" name="hobby" value="Sports"> Sports</label>
+        <label><input type="checkbox" name="hobby" value="Music"> Music</label>
+        <label><input type="checkbox" name="hobby" value="Reading"> Reading</label>
+        <label><input type="checkbox" name="hobby" value="Gaming"> Gaming</label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Additional</legend>
+      <label for="address">Address</label>
+      <textarea id="address" name="address" rows="2" placeholder="Enter address"></textarea>
+
+      <label style="display:flex; align-items:center; gap:6px; margin-top:5px;">
+        <input type="checkbox" id="terms" name="terms" required>
+        I agree to the terms and conditions <span class="req">*</span>
+      </label>
+    </fieldset>
+
+    <div class="buttons">
+      <button type="submit" class="btn submit">Submit</button>
+      <button type="reset" class="btn reset">Reset</button>
+    </div>
+
+  </form>
+</div>
+
+</body>
+</html>

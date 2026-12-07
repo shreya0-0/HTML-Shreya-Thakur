@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chitkara University - Student Services</title>
+<style>
+* { box-sizing: border-box; }
+@page { size: A4 portrait; margin: 0; }
+html, body {
+    margin: 0; padding: 0; font-family: Arial, sans-serif;
+    color: #333; background: #fff;
+}
+.page {
+    width: 210mm; height: 297mm; padding: 9mm; margin: auto;
+    display: flex; flex-direction: column; background: white;
+}
+.container {
+    border: 2px solid #ddd; padding: 14px; height: 100%;
+    display: flex; flex-direction: column;
+}
+header {
+    background: #a52a2a; color: white; text-align: center;
+    padding: 24px 10px; border-radius: 5px;
+}
+header h1 { margin: 0 0 8px; font-size: 25px; }
+header p { margin: 5px; font-size: 14px; }
+nav { text-align: center; padding: 16px; border-bottom: 2px solid #ddd; }
+nav a {
+    margin: 0 17px; color: #a52a2a; font-weight: bold;
+    text-decoration: none;
+}
+h2 {
+    color: #8b3030; font-size: 18px; margin: 15px 0 10px;
+    padding-bottom: 7px; border-bottom: 2px solid #ccc;
+}
+.intro {
+    padding: 14px; margin: 8px 0; background: #fff5f5;
+    border-left: 5px solid #a52a2a; font-size: 13px; line-height: 1.6;
+}
+.cards { display: flex; gap: 12px; margin-top: 12px; }
+.card {
+    width: 33.33%; min-height: 225px; padding: 14px 10px;
+    border: 2px solid #ccc; border-radius: 7px; background: #fafafa;
+    text-align: center; display: flex; flex-direction: column;
+    align-items: center;
+}
+.card h3 { color: #a52a2a; font-size: 16px; margin: 12px 0; }
+.card p { font-size: 12px; line-height: 1.6; margin: 10px 0; }
+button {
+    background: #a52a2a; color: white; padding: 9px 15px;
+    border: none; border-radius: 5px; margin-top: auto; cursor: pointer;
+}
+button:hover { background: #702020; }
+.benefits {
+    margin-top: 16px; padding: 14px; border: 1px solid #ddd;
+    background: #fffafa;
+}
+.benefits h2 { margin-top: 0; }
+.benefits ul { margin: 8px 0; padding-left: 25px; }
+.benefits li { font-size: 12px; line-height: 1.8; }
+.info {
+    margin-top: 16px; padding: 15px; background: #f9eeee;
+    border: 1px solid #ddd; flex-grow: 1;
+}
+.info h2 { margin-top: 0; }
+.info p { font-size: 12px; line-height: 1.5; margin: 9px 0; }
+footer {
+    text-align: center; margin-top: 12px; padding: 12px;
+    border-top: 2px solid #ddd; font-size: 12px;
+}
+footer p { margin: 5px 0; }
+@media screen {
+    body { background: #eee; }
+    .page { box-shadow: 0 0 10px #bbb; }
+}
+@media print {
+    html, body { width: 210mm; height: 297mm; background: white; }
+    .page {
+        margin: 0; box-shadow: none; break-after: avoid;
+        page-break-after: avoid;
+    }
+    header, .intro, .card, .benefits, .info, button {
+        print-color-adjust: exact; -webkit-print-color-adjust: exact;
+    }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="container">
+<header>
+    <h1>CHITKARA UNIVERSITY</h1>
+    <p>Student Services Portal</p>
+    <p>Learn | Explore | Succeed</p>
+</header>
+<nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+<section id="home">
+    <h2>Welcome to Student Services</h2>
+    <p class="intro">
+        Chitkara University provides a supportive
+        learning environment with modern academic
+        facilities and student services. Our portal
+        helps students explore learning resources,
+        career opportunities and campus facilities
+        for a better educational experience.
+    </p>
+</section>
+<section id="services">
+    <h2>Our Available Services</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Library Services</h3>
+            <p>
+                Access academic books,
+                digital libraries, research
+                journals and online study
+                materials to improve
+                your knowledge.
+            </p>
+            <button>Explore</button>
+        </div>
+        <div class="card">
+            <h3>Computer Labs</h3>
+            <p>
+                Modern computer labs
+                provide internet access,
+                programming tools,
+                practical training and
+                technical resources.
+            </p>
+            <button>View Details</button>
+        </div>
+        <div class="card">
+            <h3>Career Support</h3>
+            <p>
+                Explore internship
+                opportunities, placement
+                guidance, skill development
+                and professional career
+                support services.
+            </p>
+            <button>Learn More</button>
+        </div>
+    </div>
+</section>
+<section class="benefits">
+    <h2>Why Choose Our Student Services?</h2>
+    <ul>
+        <li>
+            Easy access to academic learning
+            resources and digital materials.
+        </li>
+        <li>
+            Well-equipped computer laboratories
+            for practical skill development.
+        </li>
+        <li>
+            Internship and placement guidance
+            for future career opportunities.
+        </li>
+        <li>
+            Supportive campus environment
+            for academic and personal growth.
+        </li>
+    </ul>
+</section>
+<section class="info" id="contact">
+    <h2>Contact and Student Support</h2>
+    <p><b>University:</b> Chitkara University</p>
+    <p><b>Department:</b> Student Services</p>
+    <p>
+        <b>Academic Support:</b>
+        Learning Resources and Computer Labs
+    </p>
+    <p>
+        <b>Career Support:</b>
+        Internship and Placement Guidance
+    </p>
+    <p>
+        <b>Our Commitment:</b>
+        Providing quality education,
+        practical learning opportunities
+        and student development support.
+    </p>
+</section>
+<footer>
+    <p>&copy; 2026 Chitkara University</p>
+    <p>Student Services | HTML & CSS Practical 25-26</p>
+</footer>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,4 @@
+Experiment 06
+
+Aim:
+Create an HTML5 form for collecting student information through an online registration portal, including personal fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.

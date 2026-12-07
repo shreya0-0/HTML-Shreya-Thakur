@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Profile | Shreya Thakur</title>
+<style>
+  /* Reset and Base Styles */
+  * { box-sizing: border-box; }
+  
+  /* Body background - Light Pink and White gradient */
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #fff0f5, #ffffff); /* Pink to White */
+    margin: 0; padding: 20px;
+    font-size: 12px; color: #333;
+  }
+
+  /* Combined Selector (element + class) */
+  div.profile-card {
+    max-width: 600px; margin: auto;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(255, 105, 180, 0.2);
+    overflow: hidden;
+    border: 1px solid #ffb6c1; /* Light pink border */
+  }
+
+  /* Header styling */
+  .header-section {
+    background: linear-gradient(135deg, #ff69b4, #ff1493); /* Pink gradient */
+    padding: 20px;
+    text-align: center;
+    color: #ffffff;
+  }
+
+  /* ID Selector - Highest Specificity for the name */
+  #student-name {
+    margin: 0;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+  }
+
+  /* Element Selector */
+  p {
+    margin: 5px 0 0;
+    font-size: 12px;
+  }
+
+  /* Class Selector */
+  .uid-text {
+    font-weight: bold;
+    background: rgba(255, 255, 255, 0.2);
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 12px;
+    margin-top: 6px;
+  }
+
+  /* Main content area */
+  .content {
+    padding: 20px;
+  }
+
+  /* Profile image styling */
+  .profile-img-container {
+    text-align: center;
+    margin-top: -50px; /* Pulls image up into the header */
+    margin-bottom: 15px;
+  }
+  
+  /* Attribute Selector (selects image with specific alt attribute) */
+  img[alt="Profile Picture"] {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 4px solid #ffffff;
+    object-fit: cover;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    background-color: #ffb6c1;
+  }
+
+  /* Headings */
+  h3 {
+    color: #ff1493; /* Deep Pink */
+    font-size: 14px;
+    border-bottom: 2px solid #ffe4e1;
+    padding-bottom: 4px;
+    margin: 15px 0 8px;
+  }
+
+  /* Specificity Demo */
+  .info-text {
+    color: #555;
+    line-height: 1.6;
+  }
+
+  #career-objective {
+    color: #ff1493; /* ID overrides class color */
+    background: #fff0f5;
+    padding: 10px;
+    border-left: 4px solid #ff69b4;
+    border-radius: 4px;
+  }
+
+  /* Lists */
+  ul {
+    padding-left: 18px;
+    margin: 5px 0;
+    color: #444;
+  }
+  li {
+    margin-bottom: 4px;
+  }
+
+  /* Table */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+    margin-top: 5px;
+  }
+  th {
+    background: #ff69b4;
+    color: #fff;
+    padding: 6px;
+    text-align: left;
+  }
+  td {
+    padding: 6px;
+    border-bottom: 1px solid #ffe4e1;
+  }
+  
+  /* Footer */
+  footer {
+    text-align: center;
+    font-size: 10px;
+    color: #888;
+    padding: 10px;
+    border-top: 1px solid #ffe4e1;
+    background: #fffafc;
+  }
+</style>
+</head>
+<body>
+
+<div class="profile-card">
+
+  <!-- Header -->
+  <div class="header-section">
+    <h1 id="student-name">Shreya Thakur</h1>
+    <p class="uid-text">UID: 2610991125</p>
+    <p>B.E. Computer Science Engineering | Semester 1</p>
+  </div>
+
+  <div class="content">
+
+    <!-- Profile Image -->
+    <div class="profile-img-container">
+      <!-- REPLACE THIS SRC WITH "shreya.jpg" IF YOU HAVE YOUR PHOTO -->
+      <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300" alt="Profile Picture">
+    </div>
+
+    <!-- Introduction -->
+    <h3>Professional Introduction</h3>
+    <p class="info-text">
+      I am a first-year Computer Science Engineering student at Chitkara University with a strong interest in web development and emerging technologies. I enjoy learning new programming languages and building creative, user-friendly interfaces.
+    </p>
+
+    <!-- Education Details (Table) -->
+    <h3>Education Details</h3>
+    <table>
+      <tr>
+        <th>Degree</th>
+        <th>Institution</th>
+        <th>Year</th>
+      </tr>
+      <tr>
+        <td>B.E. CSE</td>
+        <td>Chitkara University</td>
+        <td>2026 - Present</td>
+      </tr>
+      <tr>
+        <td>12th (PCM)</td>
+        <td>Senior Secondary School</td>
+        <td>2025</td>
+      </tr>
+    </table>
+
+    <!-- Skills & Interests -->
+    <h3>Technical Skills</h3>
+    <ul>
+      <li>HTML5, CSS3 (Web Fundamentals)</li>
+      <li>C Programming &amp; Logic Building</li>
+      <li>Problem Solving &amp; Algorithms</li>
+    </ul>
+
+    <h3>Areas of Interest</h3>
+    <ul>
+      <li>Frontend Web Development</li>
+      <li>UI/UX Design</li>
+      <li>Artificial Intelligence</li>
+    </ul>
+
+    <!-- Specificity & Inheritance Demonstration -->
+    <h3>Career Objective</h3>
+    <p id="career-objective" class="info-text">
+      To become a skilled software professional by continuously improving my programming abilities and building innovative, accessible web solutions that solve real-world problems.
+    </p>
+
+  </div>
+
+  <footer>
+    Chitkara University | Department of Computer Science and Engineering
+  </footer>
+
+</div>
+
+</body>
+</html>:
